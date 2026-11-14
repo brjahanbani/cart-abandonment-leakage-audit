@@ -16,6 +16,7 @@ authors:
     affiliation: "Bahçeşehir University"
   - family-names: "Sayar"
     given-names: "Ahmet"
+    orcid: "https://orcid.org/0000-0002-6335-459X"
     affiliation: "Bahçeşehir University"
 keywords:
   - data leakage
