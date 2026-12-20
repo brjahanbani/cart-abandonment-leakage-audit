@@ -3,7 +3,7 @@
 One command, after the inputs below are in place:
 
 ```
-python 9-Paper2/run_all.py          # 30 steps; --list shows them, --from N resumes
+python 9-Paper2/run_all.py          # 40 steps; --list shows them, --from N resumes
 ```
 
 Every step is the script that produced a committed file in `5-Results/`. A rerun should
@@ -22,6 +22,7 @@ reproduce those files exactly. The 30 steps write 45 files (`own-data__*`, `rees
 | REES46 cosmetics shop | `1-Data/rees46/raw/2019-Oct.csv`, `2019-Nov.csv` | Kaggle "eCommerce Events History in Cosmetics Shop" |
 | Taobao User Behavior | `1-Data/taobao/raw/UserBehavior.csv` (3,672,347,465 bytes, no header) | Alibaba Tianchi dataset 649 (https://tianchi.aliyun.com/dataset/649); the copy used is the Kaggle mirror "User Behavior Data from Taobao for Recommendation" (`marwa80/userbehavior`), whose file size matches |
 | Flower shop | `1-Data/own/raw/*.json` | **Private.** Not distributed; see `data_statement.md` |
+| GA4 obfuscated sample (Google Merchandise Store) | `1-Data/ga4/raw/ga4_events_raw.parquet` | BigQuery public dataset `bigquery-public-data.ga4_obfuscated_sample_ecommerce`, 1 Nov 2020 – 31 Jan 2021. Run once: `python 9-Paper2/ga4_extract.py --project <your BigQuery sandbox project>` (needs `gcloud` logged in; google-cloud-bigquery 3.47.2, google-cloud-bigquery-storage 2.44.0). The query is the one deposited with the rules (Zenodo 10.5281/zenodo.25417837) |
 
 All of `1-Data/` is git-ignored. Only aggregate results are committed.
 
@@ -49,6 +50,22 @@ committed result was reproduced byte for byte. (Earlier verified run, 2026-10-21
 behind the burst paragraph. `leak_size_mechanism.py` gained one column,
 `auto_cart_page_median_lag_s` (the flower shop's 0.6 s); rerun alone, all its older columns were
 unchanged. Both scripts are deterministic (no models, no sampling).
+
+**Added 2026-12-19 (B2 interval audit, `b2_ci_audit.md`; not yet part of a full rerun):** six
+steps of `9-Paper2/ci_audit_extra.py` (public datasets only; about 3 min for Retail Rocket, longer
+for REES46 and Taobao), which write `paper2__ci-audit__*.csv` and two small `.npy` files of L7
+bootstrap draws. `build_detection_matrix.py` now reads the seed ranges in
+`paper2__headline-cis*.csv` (L5 "unstable" label), so it moved after the three
+headline-interval steps. Its only change in output: the L5 row of each dataset gains the seed range
+in its note, and Retail Rocket's L5 becomes "unstable".
+
+**Added 2026-12-20 (C2, GA4 sixth dataset; `c2_ga4_steps.md`; not yet part of a full rerun):** two
+steps, `ga4_build_events.py` (about 1 min) and `ga4_models.py` (14 min), which write `ga4__*` and
+`paper2__ga4-*`, `paper2__headline-cis__ga4.csv` and `paper2__negative-control__ga4.csv`. Two more
+steps for the paper: `ci_audit_extra.py ga4` (the GA4 rows of Table S2, continued) and
+`ga4_scoring.py` (GA4's detection-matrix column and lenient Q8). The
+computer now has SciPy 1.18.1 (installed 17 Dec 2026). Under it, `ci_audit_extra.py retail_rocket`
+rewrote its committed file byte for byte on 20 Dec.
 
 **Added 2026-11-12 (compact manuscript):** two values in the text follow from committed files by
 taking a minimum and a maximum; no script prints them.

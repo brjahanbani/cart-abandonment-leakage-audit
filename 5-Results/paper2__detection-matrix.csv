@@ -15,15 +15,15 @@ L3 label mixes purchase and abandonment,rees46,yes,Q3,yes,,,"722 of 18560 purcha
 L3 label mixes purchase and abandonment,rees46_nov,yes,Q3,yes,,,"1178 of 31222 purchased sessions, not removed first"
 L3 label mixes purchase and abandonment,taobao,yes,Q3,yes,,,31026 of 34204 purchased sessions (no remove event)
 L4 history includes the scored purchase,retail_rocket,yes,none,no (missed),0.97-0.98,0.68-0.71,base + history; fair = history before the add
-L5 history includes later purchases,retail_rocket,weak,none,no (missed),0.68-0.73,0.68-0.71,whole period minus this visit; mean gain +0.005 (weak below +0.03)
+L5 history includes later purchases,retail_rocket,unstable,none,no (missed),0.68-0.73,0.68-0.71,whole period minus this visit; mean gain +0.005 (weak below +0.03); seed-42 gap over seeds -0.062 to +0.015 (unstable if it changes sign)
 L4 history includes the scored purchase,flower_shop,yes,none,no (missed),0.93-0.94,0.59-0.61,base + history; fair = history before the add
-L5 history includes later purchases,flower_shop,yes,none,no (missed),0.67-0.69,0.59-0.61,whole period minus this visit; mean gain +0.080 (weak below +0.03)
+L5 history includes later purchases,flower_shop,yes,none,no (missed),0.67-0.69,0.59-0.61,whole period minus this visit; mean gain +0.080 (weak below +0.03); seed-42 gap over seeds +0.031 to +0.127 (unstable if it changes sign)
 L4 history includes the scored purchase,rees46,yes,none,no (missed),0.89-0.90,0.56,base + history; fair = history before the add
-L5 history includes later purchases,rees46,yes,none,no (missed),0.60-0.62,0.56,whole period minus this visit; mean gain +0.053 (weak below +0.03)
+L5 history includes later purchases,rees46,yes,none,no (missed),0.60-0.62,0.56,whole period minus this visit; mean gain +0.053 (weak below +0.03); seed-42 gap over seeds +0.056 to +0.068 (unstable if it changes sign)
 L4 history includes the scored purchase,rees46_nov,yes,none,no (missed),0.87-0.89,0.56-0.57,base + history; fair = history before the add
-L5 history includes later purchases,rees46_nov,yes,none,no (missed),0.64-0.65,0.56-0.57,whole period minus this visit; mean gain +0.079 (weak below +0.03)
+L5 history includes later purchases,rees46_nov,yes,none,no (missed),0.64-0.65,0.56-0.57,whole period minus this visit; mean gain +0.079 (weak below +0.03); seed-42 gap over seeds +0.083 to +0.092 (unstable if it changes sign)
 L4 history includes the scored purchase,taobao,yes,none,no (missed),0.74-0.76,0.57-0.58,base + history; fair = history before the add
-L5 history includes later purchases,taobao,weak,none,no (missed),0.59,0.57-0.58,whole period minus this visit; mean gain +0.014 (weak below +0.03)
+L5 history includes later purchases,taobao,weak,none,no (missed),0.59,0.57-0.58,whole period minus this visit; mean gain +0.014 (weak below +0.03); seed-42 gap over seeds +0.012 to +0.019 (unstable if it changes sign)
 L6 checkout steps after the prediction moment,retail_rocket,n/a (not logged),none,n/a,,,
 L6 checkout steps after the prediction moment,flower_shop,yes,none,no (missed),0.83-0.87,0.58-0.62,
 L6 checkout steps after the prediction moment,rees46,n/a (not logged),none,n/a,,,

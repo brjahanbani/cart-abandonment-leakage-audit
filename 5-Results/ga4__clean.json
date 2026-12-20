@@ -1,0 +1,96 @@
+{
+  "raw_rows": 522681,
+  "rows_without_visitor_or_time_dropped": {},
+  "exact_duplicates_dropped": {},
+  "repeats_within_2s_dropped": {
+    "checkout_begin": 18771,
+    "view": 821,
+    "transaction": 274,
+    "addtocart": 167,
+    "checkout_shipping": 3
+  },
+  "repeated_purchases_same_transaction_id": 274,
+  "repeats_median_gap_ms": {
+    "checkout_begin": 69.0,
+    "transaction": 32.0
+  },
+  "events_before_bot_rules": 502645,
+  "visitors_before_bot_rules": 61335,
+  "rr_rule_bot_visitors": 49,
+  "rr_rule_bot_events": 832,
+  "rr_rule_transactions_removed": 0,
+  "clean_event_mix": {
+    "view": 384662,
+    "addtocart": 58152,
+    "checkout_begin": 19977,
+    "checkout_shipping": 19710,
+    "checkout_payment": 13894,
+    "transaction": 5418
+  },
+  "sessions": 77253,
+  "cart_sessions": 15135,
+  "cart_sessions_with_transaction": 2844,
+  "cart_session_transaction_rate": 0.1879,
+  "cart_session_events": 242168,
+  "cart_visitors": 12511,
+  "window_local_utc_minus_8": [
+    "2020-10-31 16:07:50.895000",
+    "2021-01-31 15:59:08.568000"
+  ],
+  "days_with_events": 93,
+  "stop_rule_descriptives_only": false,
+  "events_without_ga_session_id": 0.0,
+  "ga_sessions_cart_sessions": 15154,
+  "ga_sessions_cart_transaction_rate": 0.1879,
+  "burst_check_utc_minus_8": {
+    "days": 74,
+    "median_cart_sessions_per_day": 173.0,
+    "flagged_days": 21,
+    "flagged_dates": "2020-11-17, 2020-11-26, 2020-11-27, 2020-11-28, 2020-11-29, 2020-11-30, 2020-12-01, 2020-12-02, 2020-12-03, 2020-12-04, 2020-12-06, 2020-12-07, 2020-12-08, 2020-12-09, 2020-12-10, 2020-12-11, 2020-12-14, 2020-12-15, 2020-12-16, 2020-12-17, 2020-12-18",
+    "purchase_rate_flagged": 0.1968,
+    "purchase_rate_other": 0.1785,
+    "night_share_flagged": 0.2489,
+    "night_share_other": 0.2493,
+    "automated": false
+  },
+  "utc_days_without_add_to_cart": [
+    "18 days",
+    "2020-11-02",
+    "2020-11-03",
+    "2020-11-04",
+    "2020-11-05",
+    "2020-11-06",
+    "2020-11-07",
+    "2020-11-08",
+    "2020-11-09",
+    "2020-11-10",
+    "2020-11-11",
+    "2020-11-12",
+    "2020-11-13",
+    "2020-11-14",
+    "2020-11-15",
+    "2020-11-21",
+    "2020-11-22",
+    "2020-11-23",
+    "2020-11-24"
+  ],
+  "events_on_those_days": {
+    "view": 84840,
+    "checkout_begin": 4060,
+    "checkout_shipping": 4056,
+    "checkout_payment": 2664,
+    "transaction": 903,
+    "addtocart": 0
+  },
+  "burst_check_utc_sensitivity": {
+    "days": 74,
+    "median_cart_sessions_per_day": 178.5,
+    "flagged_days": 20,
+    "flagged_dates": "2020-11-26, 2020-11-27, 2020-11-28, 2020-11-30, 2020-12-01, 2020-12-02, 2020-12-03, 2020-12-04, 2020-12-05, 2020-12-07, 2020-12-08, 2020-12-09, 2020-12-10, 2020-12-11, 2020-12-12, 2020-12-14, 2020-12-15, 2020-12-16, 2020-12-17, 2020-12-18",
+    "purchase_rate_flagged": 0.2008,
+    "purchase_rate_other": 0.1753,
+    "night_share_flagged": 0.2543,
+    "night_share_other": 0.2506,
+    "automated": false
+  }
+}

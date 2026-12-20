@@ -1,0 +1,8 @@
+mechanism,dataset,present,v1_question,v1_flags,auc_leaky,auc_fair,note
+L1 count reconstructs label,ga4,approximate (60.8% of sessions; extra events: checkout steps),Q4,partial,0.962,0.711,"seed 42, visitor-grouped"
+L2 completed-session timing,ga4,yes,"Q5, Q6",yes,0.956,0.721,"seed 42, visitor-grouped"
+L3 session-level label,ga4,yes (98.3% of purchased sessions; no removals logged),Q3,yes,,,"label, no score"
+L4 history includes the scored purchase,ga4,yes,none,no (missed),0.945,0.630,"seed 42, visitor-grouped"
+L5 history includes later purchases,ga4,weak,none,no (missed),0.630,0.638,mean gain +0.004 (weak below +0.03); seed-42 gap over seeds -0.018 to -0.004 (unstable if it changes sign)
+L6 post-decision funnel steps,ga4,yes,none,no (missed),0.964,0.721,"seed 42, visitor-grouped"
+L7 hidden automated traffic,ga4,"no (21 flagged days, purchase rate 0.197 vs 0.178)",none,no (correct),,,"burst rule, UTC-8 days"

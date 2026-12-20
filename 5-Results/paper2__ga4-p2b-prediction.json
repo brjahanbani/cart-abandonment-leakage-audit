@@ -1,0 +1,37 @@
+{
+  "ga4_endings_difference_pts": 48.5,
+  "reference": [
+    {
+      "dataset": "flower_shop",
+      "diff_pts": 18.36,
+      "leak": 0.122
+    },
+    {
+      "dataset": "taobao",
+      "diff_pts": 21.19,
+      "leak": 0.1553
+    },
+    {
+      "dataset": "rees46",
+      "diff_pts": 46.24,
+      "leak": 0.2431
+    },
+    {
+      "dataset": "rees46_nov",
+      "diff_pts": 46.84,
+      "leak": 0.2216
+    },
+    {
+      "dataset": "retail_rocket",
+      "diff_pts": 58.44,
+      "leak": 0.3959
+    }
+  ],
+  "kind": "interval",
+  "bracket": [
+    "rees46_nov",
+    "retail_rocket"
+  ],
+  "predicted_leak_low": 0.2216,
+  "predicted_leak_high": 0.3959
+}

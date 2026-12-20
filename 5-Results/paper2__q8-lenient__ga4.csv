@@ -1,0 +1,5 @@
+dataset,mechanism,strict,score,best_correct,excess,lenient_0.10,lenient_0.05
+ga4,L1,partly,0.9601,0.6002,0.3599,partly,partly
+ga4,L4,missed,0.9437,0.6002,0.3435,partly,partly
+ga4,L5,missed,0.6161,0.6002,0.0159,missed,missed
+ga4,L6,missed,0.9645,0.6002,0.3643,partly,partly

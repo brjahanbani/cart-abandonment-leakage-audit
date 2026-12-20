@@ -1,0 +1,9 @@
+item,dataset,model,split,estimate,ci_lo,ci_hi,ci_vis_lo,ci_vis_hi,n_test,n_test_visitors
+lr_l2,rees46_nov,LR,stratified,0.1286,0.1229,0.135,0.1222,0.1351,36245,28749
+lr_l2,rees46_nov,LR,visitor_grouped,0.1244,0.1178,0.1303,0.1183,0.1303,36304,19134
+lr_l2,rees46_nov,LR,temporal,0.1307,0.1247,0.1367,0.1247,0.1367,36245,25271
+subset_drop,rees46_nov,XGB,visitor_grouped,-0.0252,-0.027,-0.0233,-0.027,-0.0234,36304,19134
+product_facts,rees46_nov,XGB,visitor_grouped,0.018,0.0096,0.0259,0.0094,0.0264,35737,19130
+product_facts,rees46_nov,XGB,temporal,0.0155,0.0068,0.0236,0.0072,0.0238,36191,25261
+product_facts,rees46_nov,LR,visitor_grouped,0.0103,0.0062,0.0144,0.0062,0.0139,35737,19130
+product_facts,rees46_nov,LR,temporal,0.0076,0.0034,0.0117,0.0032,0.0122,36191,25261

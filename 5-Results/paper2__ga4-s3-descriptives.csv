@@ -1,0 +1,2 @@
+dataset,cart_sessions,purchase_rate,abandoned_ending_on_add_to_cart,purchased_ending_on_add_to_cart,auto_cart_page_events,abandoned_ending_on_add_to_cart_merged,purchased_ending_on_add_to_cart_merged,purchased_ending_on_purchase,median_s_after_last_purchase,median_age_purchased_s,median_age_abandoned_s,auto_cart_page_median_lag_s,identity_holds,median_age_ratio_abandoned_to_purchased
+ga4,15135,0.1879,0.4961,0.0109,0,0.4961,0.0109,0.9314,0.0,901.0,160.2,,0.6075,0.18

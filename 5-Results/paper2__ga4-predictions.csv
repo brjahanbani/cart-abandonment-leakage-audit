@@ -1,0 +1,9 @@
+prediction,value,confirmed
+"P1 L6 sign (gap >= +0.10, session interval low end > +0.05)","+0.242 [+0.221, +0.264]",True
+P1 L6 size (+0.10 to +0.40),+0.242,True
+"P2 L2 > 0, interval excludes 0","+0.235 [+0.211, +0.258]",True
+"P2b L2 in [+0.222, +0.396]",+0.235,True
+"P3 L4 > 0, interval excludes 0","+0.315 [+0.290, +0.339]",True
+"P4 identity share strictly between 0 and 100%; L1 > 0, interval excludes 0","identity 60.8%; L1 +0.250 [+0.226, +0.274]",True
+P6 first add-to-cart: all four models' mean ROC-AUC < 0.70 on every split,LR visitor_grouped 0.530; XGB visitor_grouped 0.578; DT visitor_grouped 0.592; RF visitor_grouped 0.586; LR temporal 0.527; XGB temporal 0.547; DT temporal 0.533; RF temporal 0.549,True
+L5 (no prediction): label,"weak; mean gain +0.004; seed-42 gap -0.008, seeds -0.018 to -0.004",

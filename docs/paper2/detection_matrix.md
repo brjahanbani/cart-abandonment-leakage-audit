@@ -18,11 +18,34 @@ nine-question checklist (v1) flag it, and what does it cost?
 | **L2** Completed-session timing | Q5, Q6 | **flagged** · 0.995 vs 0.61–0.62 | **flagged** · 0.76–0.78 vs 0.58–0.62 | **flagged** · 0.96 vs 0.72–0.73 | **flagged** · 0.965 vs 0.74–0.75 | **flagged** · 0.93 vs 0.77–0.78 |
 | **L3** Label mixes purchase and abandonment | Q3 | **flagged** · 11.3% | **flagged** · 3 of 320 | **flagged** · 3.9% | **flagged** · 3.8% | **flagged** (no remove event) |
 | **L4** History includes the scored purchase | — | **missed** · 0.97–0.98 vs 0.68–0.71 | **missed** · 0.93–0.94 vs 0.59–0.61 | **missed** · 0.89–0.90 vs 0.56 | **missed** · 0.87–0.89 vs 0.56–0.57 | **missed** · 0.74–0.76 vs 0.57–0.58 |
-| **L5** History includes later purchases | — | weak · **missed** · +0.005 | **missed** · +0.080 | **missed** · +0.053 | **missed** · +0.079 | weak · **missed** · +0.014 |
+| **L5** History includes later purchases | — | unstable · **missed** · +0.005 (seeds −0.062 to +0.015) | **missed** · +0.080 | **missed** · +0.053 | **missed** · +0.079 | weak · **missed** · +0.014 |
 | **L6** Checkout steps after the prediction moment | — | not logged | **missed** · 0.83–0.87 vs 0.58–0.62 | not logged | not logged | not logged |
 | **L7** Automated traffic past the bot filter | — | absent | absent | **missed** · 0.59–0.66 vs 0.50–0.54 | absent | absent |
 
-L5 is labelled "weak" when its mean gain over the fair history is under +0.03.
+L5 is labelled "weak" when its mean gain over the fair history is under +0.03, and "unstable"
+when its seed-42 gap changes sign over the five seeds (B2 audit, 19 Dec 2026, `b2_ci_audit.md`).
+
+### Sixth column: GA4 (added 2026-12-20, pre-registered; `c2_ga4_steps.md`)
+
+The GA4 rows come from `9-Paper2/ga4_scoring.py` (`5-Results/paper2__detection-matrix__ga4.csv`,
+`paper2__q8-lenient__ga4.csv`), not from `build_detection_matrix.py`. Rerunning that script would
+read the flower shop's data again. The verdicts were recorded in the rules deposited on Zenodo
+(10.5281/zenodo.25417837) before the data were opened. The raters did not see GA4.
+AUC pairs: XGBoost, seed 42, visitor-grouped split.
+
+| Mechanism | v1 | GA4 (unrelated, pre-registered) |
+|---|---|---|
+| **L1** | Q4 | approx. (identity in 60.8% of sessions; extra events = checkout steps) · **partly** · 0.962 vs 0.711 |
+| **L2** | Q5, Q6 | **flagged** · 0.956 vs 0.721 |
+| **L3** | Q3 | **flagged** · 98.3% (no remove event) |
+| **L4** | — | **missed** · 0.945 vs 0.630 |
+| **L5** | — | weak · **missed** · mean gain +0.004 (seed-42 gap −0.008; seeds −0.018 to −0.004) |
+| **L6** | — | **missed** · 0.964 vs 0.721 (gap +0.242 [0.221, 0.264]) |
+| **L7** | — | absent (21 flagged days, all in the holiday season; purchase rate 0.197 vs 0.178) |
+
+Tally with GA4: 32 present cells, **13 flagged, 4 partly, 15 missed** (five datasets: 11/3/12).
+Lenient Q8 (margin 0.10): 13/12/7; margin 0.05: 13/16/3. GA4's L5 does not pass either margin (0.616
+against a best negative control of 0.600).
 
 ## What it shows
 

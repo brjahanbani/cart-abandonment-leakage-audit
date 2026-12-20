@@ -1,0 +1,4 @@
+dataset,config,n,true_auc,true_sd,permuted_auc,permuted_sd,permuted_min,permuted_max,max_single_feature,max_single_feature_auc
+ga4,prefix13,15104,0.5779,0.0126,0.4836,0.0086,0.4702,0.4942,repeated_views_of_cart_items,0.546
+ga4,prefix13_hist,15104,0.6002,0.0143,0.4806,0.0109,0.4651,0.4958,repeated_views_of_cart_items,0.546
+ga4,prefix13_product,15104,0.5962,0.0082,0.4726,0.0144,0.4518,0.4963,categories_so_far,0.5781

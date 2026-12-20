@@ -160,6 +160,8 @@ add("L3 label mixes purchase and abandonment", "taobao", "yes", "Q3", "yes",
          f"{tao_label['purchased_sessions']} purchased sessions (no remove event)")
 
 # L4 self-inclusion and L5 future window (history aggregates) - not in the nine questions
+l5_seeds = (pd.concat([pd.read_csv(f) for f in sorted(R.glob("paper2__headline-cis*.csv"))])
+            .query("mechanism == 'L5 history incl. later purchases'").set_index("dataset"))
 for ds, df, pre in (("retail_rocket", own_hist, "rr_"), ("flower_shop", own_hist, ""), ("rees46", ree_hist, ""),
                     ("rees46_nov", nov_hist, ""), ("taobao", tao_hist, "")):
     vcol = "rr_visitor_auc" if pre else "visitor_auc"
@@ -171,9 +173,13 @@ for ds, df, pre in (("retail_rocket", own_hist, "rr_"), ("flower_shop", own_hist
     add("L4 history includes the scored purchase", ds, "yes", "none", "no (missed)",
         rng(h("full", "base+agg")), rng(h("asof", "base+agg")), "base + history; fair = history before the add")
     gain = sum(h("full_loo", "base+agg")) / 2 - sum(h("asof", "base+agg")) / 2
-    add("L5 history includes later purchases", ds, "yes" if gain >= 0.03 else "weak", "none", "no (missed)",
+    # B2 audit (19 Dec 2026): a gap that changes sign between seeds is "unstable", not "weak".
+    s = l5_seeds.loc[ds]
+    label = "unstable" if s["gap_seed_min"] < 0 < s["gap_seed_max"] else ("yes" if gain >= 0.03 else "weak")
+    add("L5 history includes later purchases", ds, label, "none", "no (missed)",
         rng(h("full_loo", "base+agg")), rng(h("asof", "base+agg")),
-        f"whole period minus this visit; mean gain {gain:+.3f} (weak below +0.03)")
+        f"whole period minus this visit; mean gain {gain:+.3f} (weak below +0.03); "
+        f"seed-42 gap over seeds {s['gap_seed_min']:+.3f} to {s['gap_seed_max']:+.3f} (unstable if it changes sign)")
 
 # L6 post-decision funnel steps - only the flower shop logs checkout steps
 add("L6 checkout steps after the prediction moment", "retail_rocket", "n/a (not logged)", "none", "n/a")

@@ -1,0 +1,2 @@
+item,dataset,model,split,estimate,ci_lo,ci_hi,ci_vis_lo,ci_vis_hi,n_test,n_test_visitors
+l7_auc,rees46_oct_all,XGB,visitor_grouped,0.6526,0.6452,0.6595,,,41197,26709

@@ -38,10 +38,17 @@ STEPS = [
     ("Taobao: clean + sessions (10% users)", "10-Taobao/build_taobao_events.py", []),
     ("Taobao: group A", "8-REES46/replicate_paper1_rees46.py", ["--dataset", "taobao"]),
     ("Taobao: group B", "8-REES46/group_b_rees46.py", ["--dataset", "taobao"]),
-    ("detection matrix + burst check", "9-Paper2/build_detection_matrix.py", []),
     ("headline confidence intervals", "9-Paper2/headline_cis.py", []),
     ("headline confidence intervals: Taobao", "9-Paper2/headline_cis.py", ["taobao"]),
     ("headline confidence intervals: REES46 Nov", "9-Paper2/headline_cis.py", ["rees46_nov"]),
+    # after the headline CIs: the L5 "unstable" label reads their seed ranges (B2 audit)
+    ("detection matrix + burst check", "9-Paper2/build_detection_matrix.py", []),
+    ("interval audit: Retail Rocket", "9-Paper2/ci_audit_extra.py", ["retail_rocket"]),
+    ("interval audit: REES46 Oct", "9-Paper2/ci_audit_extra.py", ["rees46_oct"]),
+    ("interval audit: REES46 Oct, all days (L7)", "9-Paper2/ci_audit_extra.py", ["rees46_oct_all"]),
+    ("interval audit: REES46 Nov", "9-Paper2/ci_audit_extra.py", ["rees46_nov"]),
+    ("interval audit: Taobao", "9-Paper2/ci_audit_extra.py", ["taobao"]),
+    ("interval audit: L7 difference", "9-Paper2/ci_audit_extra.py", ["l7"]),
     ("leak-size mechanism", "9-Paper2/leak_size_mechanism.py", []),
     ("negative control: Retail Rocket", "9-Paper2/negative_control.py", ["retail_rocket"]),
     ("negative control: flower shop", "9-Paper2/negative_control.py", ["flower_shop"]),
@@ -53,6 +60,12 @@ STEPS = [
     ("Taobao: 10% sample vs full file", "9-Paper2/taobao_sample_check.py", []),
     ("scoring rules: Q4' identity share, lenient Q8", "9-Paper2/scoring_rules.py", []),
     ("REES46 Oct: day profile of the burst days", "9-Paper2/burst_day_profile.py", []),
+    # GA4 (C2). The BigQuery extraction (9-Paper2/ga4_extract.py, step S2) is not part of the run:
+    # it needs a Google Cloud login and was run once; its output 1-Data/ga4/raw/ is the input here.
+    ("GA4: clean + sessions + descriptives, P2b (S3)", "9-Paper2/ga4_build_events.py", []),
+    ("GA4: models, gaps, predictions (S4)", "9-Paper2/ga4_models.py", []),
+    ("interval audit: GA4", "9-Paper2/ci_audit_extra.py", ["ga4"]),
+    ("GA4: detection-matrix column, lenient Q8", "9-Paper2/ga4_scoring.py", []),
 ]
 
 ap = argparse.ArgumentParser()

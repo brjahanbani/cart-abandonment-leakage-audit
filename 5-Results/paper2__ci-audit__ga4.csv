@@ -1,0 +1,9 @@
+item,dataset,model,split,estimate,ci_lo,ci_hi,ci_vis_lo,ci_vis_hi,n_test,n_test_visitors
+lr_l2,ga4,LR,stratified,0.1471,0.1282,0.1663,0.1283,0.167,3027,2880
+lr_l2,ga4,LR,visitor_grouped,0.1448,0.1269,0.1638,0.1251,0.1634,2979,2503
+lr_l2,ga4,LR,temporal,0.1645,0.1439,0.1852,0.1443,0.1849,3027,2598
+subset_drop,ga4,XGB,visitor_grouped,-0.0398,-0.0464,-0.0337,-0.0468,-0.0329,2979,2503
+product_facts,ga4,XGB,visitor_grouped,0.0079,-0.0148,0.0313,-0.015,0.0319,3009,2500
+product_facts,ga4,XGB,temporal,0.0081,-0.0168,0.0319,-0.016,0.0341,3021,2596
+product_facts,ga4,LR,visitor_grouped,0.0934,0.067,0.1208,0.0678,0.1215,3009,2500
+product_facts,ga4,LR,temporal,0.0548,0.0285,0.0808,0.0272,0.0824,3021,2596

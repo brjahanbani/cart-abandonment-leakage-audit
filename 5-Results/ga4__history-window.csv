@@ -1,0 +1,8 @@
+window,features,visitor_auc,visitor_sd,temporal_auc,temporal_sd
+none,base,0.6024,0.0132,0.5587,0.0
+asof,agg_only,0.5367,0.0052,0.502,0.0
+asof,base+agg,0.6258,0.0106,0.5599,0.0
+full_loo,agg_only,0.5953,0.0097,0.5438,0.0
+full_loo,base+agg,0.6161,0.0092,0.5767,0.0
+full,agg_only,0.9416,0.0043,0.9396,0.0
+full,base+agg,0.9437,0.0038,0.9437,0.0

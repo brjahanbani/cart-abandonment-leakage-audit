@@ -1,0 +1,10 @@
+{
+  "cart_sessions": 15135,
+  "purchased_sessions": 2844,
+  "purchase_before_first_add_removed": 31,
+  "purchased_sessions_with_carted_item_not_bought_not_removed": 2796,
+  "share_of_purchased_sessions": 0.9831,
+  "first_add_rows": 15104,
+  "first_add_positive_rate": 0.1862,
+  "ga_sessions_cart_sessions": 15154
+}

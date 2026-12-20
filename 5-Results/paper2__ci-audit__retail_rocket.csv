@@ -1,0 +1,5 @@
+item,dataset,model,split,estimate,ci_lo,ci_hi,ci_vis_lo,ci_vis_hi,n_test,n_test_visitors
+lr_l2,retail_rocket,LR,stratified,0.2151,0.1997,0.2298,0.1975,0.2321,8784,8176
+lr_l2,retail_rocket,LR,visitor_grouped,0.2287,0.2133,0.2442,0.2003,0.2568,8705,7543
+lr_l2,retail_rocket,LR,temporal,0.2223,0.208,0.2373,0.202,0.2439,8783,7762
+subset_drop,retail_rocket,XGB,visitor_grouped,-0.0044,-0.0056,-0.003,-0.006,-0.003,8705,7543

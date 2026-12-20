@@ -14,11 +14,17 @@ events_clean.csv
 # Public Taobao User Behavior download (3.7 GB)
 1-Data/taobao/
 
+# Public GA4 obfuscated sample extract (BigQuery, paper 2 C2); rebuilt by 9-Paper2/ga4_extract.py
+1-Data/ga4/
+
 # Manuscript: build outputs, and the journal-branded PDFs sent to IJACSA
 # (kept locally as the reference the build checks against; not published)
 paper/build/
 paper/ijacsa/submitted-pdf/
 paper/camera-ready/Submitted Files/*.pdf
+
+# Public CORDIS dumps for Paper 3 (H2020 + Horizon Europe, ~400 MB unpacked); re-download, never commit
+1-Data/cordis/
 
 # Python
 __pycache__/
@@ -43,6 +49,7 @@ docs/paper3/papers/*.pdf
 
 # BAYEK application: per-part PDFs made by tools/ethics_build_pdf.py (regenerated)
 docs/thesis/LEE Etik Kurul/Application 2026-11/pdf/
+docs/thesis/LEE Etik Kurul/Application 2026-12/pdf/
 
 # Personal Claude Code hooks (positions reminder); never committed or published
 .claude/settings.local.json
@@ -61,3 +68,6 @@ docs/paper3/confidential/
 # the final BAYEK PDF contains the owner's signed letter (2026-11-10)
 docs/thesis/LEE Etik Kurul/FILLED - SIGNED/
 Babak Rad Jahanbani_2595676_*.pdf
+
+# Personal documents for applications (IDs, transcripts, test reports): never in git
+docs/positions/*/Docs/

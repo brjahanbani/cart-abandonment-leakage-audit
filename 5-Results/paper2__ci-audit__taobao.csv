@@ -1,0 +1,9 @@
+item,dataset,model,split,estimate,ci_lo,ci_hi,ci_vis_lo,ci_vis_hi,n_test,n_test_visitors
+lr_l2,taobao,LR,stratified,0.0777,0.0721,0.0829,0.0723,0.0833,64695,39339
+lr_l2,taobao,LR,visitor_grouped,0.085,0.0797,0.0901,0.0798,0.0901,64430,14818
+lr_l2,taobao,LR,temporal,0.0839,0.0783,0.0892,0.0784,0.0897,64694,41003
+subset_drop,taobao,XGB,visitor_grouped,-0.022,-0.0235,-0.0205,-0.0235,-0.0203,64430,14818
+product_facts,taobao,XGB,visitor_grouped,0.0064,-0.0021,0.0148,-0.0016,0.0151,61540,14678
+product_facts,taobao,XGB,temporal,0.016,0.007,0.0249,0.0073,0.0246,62083,39946
+product_facts,taobao,LR,visitor_grouped,0.0138,0.0076,0.0198,0.0072,0.0205,61540,14678
+product_facts,taobao,LR,temporal,0.0167,0.0093,0.0239,0.0093,0.0237,62083,39946
