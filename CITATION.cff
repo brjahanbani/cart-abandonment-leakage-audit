@@ -4,8 +4,11 @@ title: "Cart-abandonment leakage audit: code and aggregate results"
 abstract: >-
   Code and aggregate results for two studies of data leakage in cart-abandonment
   prediction: a leakage audit of completed-session features on the Retail Rocket
-  dataset, and a test of the resulting nine-question checklist on five datasets
-  from four shops. One command reruns every result of the second study.
+  dataset, and a test of the resulting nine-question checklist on five public
+  datasets from four shops, with tuned and sequence models and an automated
+  leakage check. One command reruns every result of the second study.
+version: "v1.2"
+date-released: "2026-12-24"
 type: software
 license: MIT
 repository-code: "https://github.com/brjahanbani/cart-abandonment-leakage-audit"
