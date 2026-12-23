@@ -16,8 +16,9 @@ produces it in [docs/results_provenance.md](docs/results_provenance.md).
 
 ## Paper 2: does the leakage checklist transfer?
 
-"Testing and Extending a Point-in-Time Leakage Checklist for Cart-Abandonment
-Prediction on Independent E-Commerce Data" (submitted for publication). It tests the
+"Does a Leakage Checklist Transfer? Testing and Extending a Point-in-Time Audit
+for Cart-Abandonment Prediction on Independent E-Commerce Data" (submitted for
+publication). It tests the
 nine-question checklist of the first paper on five public datasets from four
 shops (Retail Rocket, REES46 October and November 2019, Taobao, and the Google
 Analytics 4 sample, whose rules were deposited before its data were opened), adds
