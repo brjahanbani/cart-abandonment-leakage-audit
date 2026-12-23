@@ -39,7 +39,7 @@ docs/paper2/manuscript/template/
 # Reading and sharing copies of Paper 1 and Paper 2 (regenerated; not sources)
 docs/paper2/manuscript/MANUSCRIPT.pdf
 docs/paper2/manuscript/paper2_changes_since_*.pdf
-docs/paper2/manuscript/paper2_overleaf.zip
+docs/paper2/manuscript/paper2_overleaf*.zip
 docs/paper2/manuscript/paper2_overleaf*/
 paper/camera-ready/PRIOR.pdf
 
@@ -71,3 +71,6 @@ Babak Rad Jahanbani_2595676_*.pdf
 
 # Personal documents for applications (IDs, transcripts, test reports): never in git
 docs/positions/*/Docs/
+
+# partner-finder demo: built page with embedded data (rebuild: python -I 11-Paper3/demo/demo_export.py build)
+11-Paper3/demo/build/

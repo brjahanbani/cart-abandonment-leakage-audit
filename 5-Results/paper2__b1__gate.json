@@ -1,0 +1,7 @@
+{
+  "rule": "model-limited if B1 best - published best > 0.05 in any of 10 cells (rules section 6)",
+  "cells": 10,
+  "cells_crossed": 0,
+  "max_gap": 0.0282,
+  "verdict": "data-limited strengthened"
+}

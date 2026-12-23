@@ -3,7 +3,7 @@
 One command, after the inputs below are in place:
 
 ```
-python 9-Paper2/run_all.py          # 40 steps; --list shows them, --from N resumes
+python 9-Paper2/run_all.py          # 52 steps; --list shows them, --from N resumes
 ```
 
 Every step is the script that produced a committed file in `5-Results/`. A rerun should
@@ -67,6 +67,23 @@ steps for the paper: `ci_audit_extra.py ga4` (the GA4 rows of Table S2, continue
 computer now has SciPy 1.18.1 (installed 17 Dec 2026). Under it, `ci_audit_extra.py retail_rocket`
 rewrote its committed file byte for byte on 20 Dec.
 
+**Added 2026-12-22 (B1, tuned and sequence models; `b1_rules_2026-12-22.md`, results in
+`b1_results_2026-12-22.md`; not yet part of a full rerun):** six steps of
+`9-Paper2/b1_tuned_sequence.py` (GA4, Retail Rocket, REES46 Oct, REES46 Nov, Taobao, summary), which
+write `paper2__b1__*`. They need lightgbm 4.5.0 and torch 2.12.0 (CPU). The first run took 100 min
+on the 12 GB laptop (Taobao 49 min). Each dataset step first refits the protocol's default XGBoost
+and stops if it does not reproduce the committed means within 0.0005. Importing the REES46/Taobao
+builders rewrites their `*__label-checks__*.json`; on 22 Dec these stayed byte for byte. A second
+run of B1 itself has not been made yet, so byte-for-byte reproduction of `paper2__b1__*` is not
+yet checked (LightGBM runs with `deterministic=True`; torch on CPU).
+
+**Added 2026-12-23 (D1, automated checker; `d1_rules_2026-12-23.md`, results in
+`d1_results_2026-12-23.md`):** six steps of `9-Paper2/d1_checker.py` (GA4, Retail Rocket, REES46
+Oct, REES46 Nov, Taobao, summary), which write `paper2__d1__*`. The second run took 40 min. GA4 was
+run twice with the same output (identical CSV). Each dataset step first checks that its per-session
+feature functions reproduce the paper's tables on the 300 sampled sessions (0 mismatches on all
+five). No models are fitted.
+
 **Verified rerun of the public-data steps (2026-12-21):** the 28 of the 40 steps that never open
 the flower-shop data ran in 195 minutes on the 12 GB laptop (SciPy 1.18.1). This covers Retail
 Rocket, REES46 October and November, Taobao and GA4, and includes every step added since
@@ -74,8 +91,9 @@ Rocket, REES46 October and November, Taobao and GA4, and includes every step add
 the Taobao and REES46 November interval audits (26 and 16 min) and the REES46 November headline
 intervals (17 min). All 51 committed result files these steps write were rewritten, and
 `git status` stayed clean: every one was reproduced byte for byte. The other 12 steps (1–5, 16, 19,
-26, 28, 32, 33, 35) read the flower-shop data or its results. They wait for the ethics approval
-letter and will run before submission.
+26, 28, 32, 33, 35) read the flower-shop data or its results. **Since 2026-12-23 the flower shop is
+not part of the paper** (five public datasets only), so these steps are kept for the record but
+no number in the manuscript depends on them.
 
 **Added 2026-11-12 (compact manuscript):** two values in the text follow from committed files by
 taking a minimum and a maximum; no script prints them.

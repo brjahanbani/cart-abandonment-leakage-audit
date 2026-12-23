@@ -1,0 +1,17 @@
+{
+  "rule": "zero false alarms on the 14 controls (rules section 5)",
+  "controls": 14,
+  "false_alarms": 0,
+  "present_in_scope": 21,
+  "designated_flagged": 19,
+  "any_test_flagged": 21,
+  "t1_l1_verdicts": {
+    "retail_rocket": "exact",
+    "rees46_oct": "none",
+    "rees46_nov": "none",
+    "taobao": "approximate",
+    "ga4": "approximate"
+  },
+  "integrity_mismatches": 0,
+  "verdict": "gate met"
+}

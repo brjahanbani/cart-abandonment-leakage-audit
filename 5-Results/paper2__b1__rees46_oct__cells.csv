@@ -1,0 +1,3 @@
+dataset,split,xgb_default_mean,xgb_committed_mean,check_diff,GRU_mean,LGBM_tuned_mean,XGB_tuned_mean,GRU_sd,LGBM_tuned_sd,XGB_tuned_sd,b1_best_model,b1_best_mean,published_best_model,published_best,gap_vs_published_best,s42_best_minus_default,s42_ci_lo,s42_ci_hi
+rees46_oct,visitor_grouped,0.5327,0.5327,0.0,0.5562,0.5517,0.5516,0.0039,0.0033,0.0026,GRU,0.5562,DT,0.5377,0.0185,0.0192,0.0067,0.0305
+rees46_oct,temporal,0.5324,0.5324,0.0,0.5642,0.553,0.5517,0.0013,0.002,0.002,GRU,0.5642,LR,0.5456,0.0186,0.0308,0.02,0.0425

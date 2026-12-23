@@ -66,6 +66,20 @@ STEPS = [
     ("GA4: models, gaps, predictions (S4)", "9-Paper2/ga4_models.py", []),
     ("interval audit: GA4", "9-Paper2/ci_audit_extra.py", ["ga4"]),
     ("GA4: detection-matrix column, lenient Q8", "9-Paper2/ga4_scoring.py", []),
+    # B1 (docs/paper2/b1_rules_2026-12-22.md): tuned LightGBM/XGBoost + GRU at the first add-to-cart.
+    ("B1: GA4", "9-Paper2/b1_tuned_sequence.py", ["ga4"]),
+    ("B1: Retail Rocket", "9-Paper2/b1_tuned_sequence.py", ["retail_rocket"]),
+    ("B1: REES46 Oct (from 9 Oct)", "9-Paper2/b1_tuned_sequence.py", ["rees46_oct"]),
+    ("B1: REES46 Nov", "9-Paper2/b1_tuned_sequence.py", ["rees46_nov"]),
+    ("B1: Taobao", "9-Paper2/b1_tuned_sequence.py", ["taobao"]),
+    ("B1: summary and gate", "9-Paper2/b1_tuned_sequence.py", ["summary"]),
+    # D1 (docs/paper2/d1_rules_2026-12-23.md): automated leakage checker.
+    ("D1: GA4", "9-Paper2/d1_checker.py", ["ga4"]),
+    ("D1: Retail Rocket", "9-Paper2/d1_checker.py", ["retail_rocket"]),
+    ("D1: REES46 Oct (from 9 Oct)", "9-Paper2/d1_checker.py", ["rees46_oct"]),
+    ("D1: REES46 Nov", "9-Paper2/d1_checker.py", ["rees46_nov"]),
+    ("D1: Taobao", "9-Paper2/d1_checker.py", ["taobao"]),
+    ("D1: summary and gate", "9-Paper2/d1_checker.py", ["summary"]),
 ]
 
 ap = argparse.ArgumentParser()
